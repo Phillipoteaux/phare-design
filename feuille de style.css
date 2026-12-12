@@ -288,6 +288,10 @@ nav a:hover {
   border-bottom: 2px solid var(--brume);
 }
 
+.last-groupe {
+  border-bottom: 0;
+}
+
 .groupe > h3 {
   color: var(--violet);
   font-size: 1.75rem;
@@ -302,6 +306,15 @@ nav a:hover {
 .groupe dt {
   font: 700 1.2rem Outfit, sans-serif;
   margin-bottom: .3rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.groupe dt img {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
 }
 
 .groupe dd {
